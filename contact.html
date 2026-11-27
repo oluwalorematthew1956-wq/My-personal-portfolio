@@ -11,7 +11,7 @@
     <meta name="description" content="Contact Me">
     <title>Contact Me</title>
     <!--prettier-ignore-->
-    <link rel="icon" href="html.png" typle="image/x-icon">
+    <link rel="icon" href="html.png" type="image/x-icon">
     <!--prettier-ignore-->
     <link rel="stylesheet" href="style.css">
   </head>
@@ -19,7 +19,7 @@
   <body>
     <header>
       <h1>Contact Me</h1>
-      <p>Want a website for your restaurant? Message me today.</p>
+      <p>Want a website for your business? Message me today.</p>
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -32,13 +32,21 @@
 
     <main>
       <section>
-        <h2>Get Your Restaurant Website</h2>
+        <h2>Get Your Business Website</h2>
         <p>
           <strong>Fastest way:</strong> Message me on WhatsApp and send your
-          menu.
+          services / menu.
         </p>
         <p>
-          <a href="https://wa.me/2347054823918">💬 Message Me on WhatsApp →</a>
+          <a href="https://wa.me/2347054823918" target="_blank"
+            >💬 Message Me on WhatsApp →</a
+          >
+        </p>
+        <p>
+          <strong>How it works:</strong> You pay 50% to start, 50% when your
+          website is live. You own your website. Monthly maintenance is a
+          separate paid service, only if you want me to keep updating it for
+          you.
         </p>
       </section>
 
@@ -47,7 +55,7 @@
         <form name="contact" method="POST" data-netlify="true">
           <input type="hidden" name="form-name" value="contact" />
           <fieldset>
-            <legend>About Your Restaurant</legend>
+            <legend>About Your Business</legend>
             <p>
               <label for="firstName">Your First Name *</label><br />
               <input
@@ -72,22 +80,23 @@
               />
             </p>
             <p>
-              <label for="restaurant">Restaurant Name *</label><br />
+              <label for="business">Business Name *</label><br />
               <input
                 type="text"
-                name="restaurant"
-                id="restaurant"
+                name="business"
+                id="business"
                 placeholder="e.g. Maria's Taco Shop"
                 required
               />
             </p>
             <p>
-              <label for="country">Where is your restaurant? *</label><br />
+              <label for="country">Where is your business? *</label><br />
               <select name="country" id="country" required>
                 <option value="">Choose country</option>
                 <option value="USA">USA</option>
                 <option value="UK">UK</option>
                 <option value="Canada">Canada</option>
+                <option value="Nigeria">Nigeria</option>
                 <option value="Other">Other</option>
               </select>
             </p>
@@ -97,7 +106,7 @@
                 type="email"
                 name="email"
                 id="email"
-                placeholder="you@restaurant.com"
+                placeholder="you@business.com"
                 required
               />
             </p>
@@ -114,7 +123,7 @@
           </fieldset>
 
           <fieldset>
-            <legend>Tell Me About Your Menu</legend>
+            <legend>Tell Me About Your Business</legend>
             <label for="message">Your Message *</label><br />
             <textarea
               name="message"
@@ -134,7 +143,9 @@
     </main>
 
     <footer>
-      <p>© 2026 Oluwalore Tijesu Matthew - Web Developer for Restaurants</p>
+      <p>
+        © 2026 Oluwalore Tijesu Matthew - Web Developer for Small Businesses
+      </p>
       <p><a href="#">↑ Back to Top</a></p>
     </footer>
     <script src="script.js"></script>
